@@ -26,7 +26,7 @@ A simple FastAPI service that matches tenants to rental properties based on budg
 
 1. **Clone and navigate to project**
    ```bash
-   cd /home/jcc525/Documents/Work/Misc/InterviewPrep
+   cd /YourFolder
    ```
 
 2. **Create virtual environment and install dependencies**
