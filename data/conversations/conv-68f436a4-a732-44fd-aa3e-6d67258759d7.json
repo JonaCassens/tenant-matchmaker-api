@@ -1,0 +1,88 @@
+{
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hey there! 😊 Are you looking for your new place in Shoreditch? I'm here to help! What's on your wishlist?"
+    },
+    {
+      "role": "user",
+      "content": "Hi! Yes, I'm on the hunt. Fresh start and all that. I'm a single parent, my kid stays with me on weekends."
+    },
+    {
+      "role": "assistant",
+      "content": "A fresh start sounds exciting! So, how many bedrooms do you think you need for you and your kid when they're over?"
+    },
+    {
+      "role": "user",
+      "content": "Two bedrooms should do the trick. One for me and one for my kid. Flexibility is key!"
+    },
+    {
+      "role": "assistant",
+      "content": "That makes sense. Two bedrooms will give you both the space you need. How about the budget? What's your sweet spot with rent?"
+    },
+    {
+      "role": "user",
+      "content": "Hmm, I’d like to keep it under £2500 a month, but can wiggle a bit if it ticks all my boxes."
+    },
+    {
+      "role": "assistant",
+      "content": "Totally get that! We should be able to find some good options around that range. How about outside space? Are you dreaming of a garden or a balcony? 🌿"
+    },
+    {
+      "role": "user",
+      "content": "A balcony would be lovely! It's nice to have a little outdoor escape, but I can do without if needed."
+    },
+    {
+      "role": "assistant",
+      "content": "A little balcony oasis sounds perfect! Speaking of wishes, do you have any other must-haves, like parking or a lift?"
+    },
+    {
+      "role": "user",
+      "content": "A lift would be a plus, got a bad knee from an old injury. No need for parking, though."
+    },
+    {
+      "role": "assistant",
+      "content": "Noted! Let's be kind to that knee then 🚶‍♀️. Are you thinking of moving into a furnished space, or would you prefer unfurnished?"
+    },
+    {
+      "role": "user",
+      "content": "Unfurnished works for me. I've got my own bits and bobs that I want to bring along."
+    },
+    {
+      "role": "assistant",
+      "content": "Bringing your own stuff can make it feel more like home. 🏠 How many are you in total? Just you and your kid on weekends?"
+    },
+    {
+      "role": "user",
+      "content": "Yep, just us two. Oh, wait, we've got a pet goldfish too. 😉"
+    },
+    {
+      "role": "assistant",
+      "content": "Nice! Your goldfish will love the new view! When are you thinking of making the move? Are you flexible on dates?"
+    },
+    {
+      "role": "user",
+      "content": "Looking to move in about a month. There's a bit of wiggle room there if needed."
+    },
+    {
+      "role": "assistant",
+      "content": "Perfect, that gives us a good window to find just the right place. 🕒 Have you checked out any properties yet, or is the search just starting?"
+    },
+    {
+      "role": "user",
+      "content": "I've seen a couple but nothing clicked. One was too cramped, another too noisy."
+    },
+    {
+      "role": "assistant",
+      "content": "Ah, finding the right vibe is key! We'll make sure to find something that's just right for you. Anything else on your mind about the move?"
+    },
+    {
+      "role": "user",
+      "content": "No, that's pretty much it. Just hoping for a smooth transition."
+    },
+    {
+      "role": "assistant",
+      "content": "You've got this! I'll keep an eye out for options that fit your needs. Can't wait to help find your new home! 🏡"
+    }
+  ]
+}

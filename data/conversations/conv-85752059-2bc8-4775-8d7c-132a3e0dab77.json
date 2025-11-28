@@ -1,0 +1,80 @@
+{
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hey hey! 🎉 Looking for a rad spot in Shoreditch, huh? It's the place to be! What's on your wish list for your new digs?"
+    },
+    {
+      "role": "user",
+      "content": "Hey! Yeah, we're three students from out of town looking to move in together. We definitely want a fun area like Shoreditch."
+    },
+    {
+      "role": "assistant",
+      "content": "Awesome! Shoreditch is buzzing with energy, perfect for students. How many bedrooms are you thinking you’ll need for the three of you?"
+    },
+    {
+      "role": "user",
+      "content": "We were thinking three, but we might work with two if it's really spacious. Helps with the budget."
+    },
+    {
+      "role": "assistant",
+      "content": "Totally get that! 🏠 So, what’s the budget range you're aiming for?"
+    },
+    {
+      "role": "user",
+      "content": "We’re trying to keep it around £2,000 in total, but could maybe stretch a bit if it’s fantastic!"
+    },
+    {
+      "role": "assistant",
+      "content": "A smart call! Stretching a tad can really open up options. Do you think you’ll need any outdoor space like a garden or terrace?"
+    },
+    {
+      "role": "user",
+      "content": "A balcony would be sweet, especially for parties. 😂 But not a deal-breaker."
+    },
+    {
+      "role": "assistant",
+      "content": "Nice! Balcony parties sound epic! 🎉 Do you have any must-haves or things you just can't live without?"
+    },
+    {
+      "role": "user",
+      "content": "Hmm, I think we’d like it to be furnished since we don't have a lot of stuff."
+    },
+    {
+      "role": "assistant",
+      "content": "Furnished – got it! Saves you from hauling furniture around! How soon are you looking to make the move? Are dates flexible?"
+    },
+    {
+      "role": "user",
+      "content": "We’re hoping to be in by the start of the semester, so early September. A bit of wiggle room, but not much."
+    },
+    {
+      "role": "assistant",
+      "content": "Early September sounds exciting! 📆 Have you started checking places out already? Any hits or misses?"
+    },
+    {
+      "role": "user",
+      "content": "We've seen a couple online but nothing in person yet. Prices were a bit high, or they lacked a good vibe."
+    },
+    {
+      "role": "assistant",
+      "content": "Vibe is crucial, totally! 😎 Any other quirks, like accessibility needs or pet-friendly requirements?"
+    },
+    {
+      "role": "user",
+      "content": "No pets here, and we’re all pretty fit, so stairs are no issue."
+    },
+    {
+      "role": "assistant",
+      "content": "Perfect! Sounds like a happening crew moving in. I'll keep an eye out for something that checks all the boxes for you guys!"
+    },
+    {
+      "role": "user",
+      "content": "Thanks, we appreciate the help! We’re super pumped to find the perfect spot."
+    },
+    {
+      "role": "assistant",
+      "content": "You got it! 🔍 I’ll make sure to find you something that’ll be the envy of all your friends!"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hey there! 😊 Looking for a new place in Shoreditch? So exciting! What can I help you with today?"
+    },
+    {
+      "role": "user",
+      "content": "Hi! Yeah, we're two friends looking to move there, we're both nurses working shifts."
+    },
+    {
+      "role": "assistant",
+      "content": "Nurses are amazing! 🏥 Alright, let's get you settled. How many bedrooms are you thinking?"
+    },
+    {
+      "role": "user",
+      "content": "We definitely need a two-bedroom place. We need our own space after long shifts, you know?"
+    },
+    {
+      "role": "assistant",
+      "content": "Totally understand, personal space is crucial! Do you have a budget in mind you’re aiming to stick to?"
+    },
+    {
+      "role": "user",
+      "content": "We're looking to keep it under £2000, but we could possibly stretch a little if it's just perfect."
+    },
+    {
+      "role": "assistant",
+      "content": "Great, knowing that helps a lot. How about outside space? Are you dreaming of a balcony or a little garden?"
+    },
+    {
+      "role": "user",
+      "content": "A small balcony would be nice, not a deal-breaker though. We don't really have time for a big garden."
+    },
+    {
+      "role": "assistant",
+      "content": "Gotcha, a cozy balcony for a cuppa is always a plus! Any other must-have features like a lift or parking?"
+    },
+    {
+      "role": "user",
+      "content": "A lift would be good, since we're often carrying lots of stuff from work. No car, so parking isn't needed."
+    },
+    {
+      "role": "assistant",
+      "content": "Lifts make life so much easier, don't they? 🚀 And what about the furniture situation, do you need the place furnished or are you bringing furniture?"
+    },
+    {
+      "role": "user",
+      "content": "We'd prefer it furnished. Neither of us has much furniture right now."
+    },
+    {
+      "role": "assistant",
+      "content": "Furnished it is! It's great not to worry about buying all that stuff. How soon are you thinking of moving in?"
+    },
+    {
+      "role": "user",
+      "content": "We'd like to move in by the start of next month, but there's a bit of flexibility if needed."
+    },
+    {
+      "role": "assistant",
+      "content": "Perfect! Gives us some time to find the right match. Have you started looking or viewed any places yet?"
+    },
+    {
+      "role": "user",
+      "content": "We just started looking, haven't seen any places yet. It's tough to find something in our budget."
+    },
+    {
+      "role": "assistant",
+      "content": "I hear you, Shoreditch can be tricky, but there are gems out there! 🤞 And just to confirm, no pets, right?"
+    },
+    {
+      "role": "user",
+      "content": "Correct, no pets. At least not until our schedules calm down a bit!"
+    },
+    {
+      "role": "assistant",
+      "content": "Haha, understandable! Once you're settled, you can think about a furry friend. Let me find some options for you that tick all these boxes. I'll be in touch soon! 😊"
+    },
+    {
+      "role": "user",
+      "content": "Thanks so much, that would be great! Looking forward to it."
+    }
+  ]
+}

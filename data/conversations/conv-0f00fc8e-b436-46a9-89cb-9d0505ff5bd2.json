@@ -1,0 +1,96 @@
+{
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hello there! 👋 Looking to find a new home in Shoreditch, right? I'm here to make that process smooth and fun! What can I help you with today?"
+    },
+    {
+      "role": "user",
+      "content": "Hi! Yes, I'm looking for something high-end. I've got two dogs, so need to make sure they're happy too."
+    },
+    {
+      "role": "assistant",
+      "content": "Ah, I love dogs! 🐶 Big or small? I bet they're adorable."
+    },
+    {
+      "role": "user",
+      "content": "They're big! Definitely need some space for them to roam around."
+    },
+    {
+      "role": "assistant",
+      "content": "Gotcha, space is key, especially for larger dogs. How many bedrooms are you thinking of?"
+    },
+    {
+      "role": "user",
+      "content": "I think three bedrooms would be ideal. I need room for an office since I work from home."
+    },
+    {
+      "role": "assistant",
+      "content": "Three bedrooms sounds like a great plan, especially for working from home. What's your budget like?"
+    },
+    {
+      "role": "user",
+      "content": "I can go up to £5000 a month, but would prefer something closer to £4500."
+    },
+    {
+      "role": "assistant",
+      "content": "That's a solid budget! We should be able to find some fantastic options in Shoreditch. What about outdoor space? A garden or balcony perhaps?"
+    },
+    {
+      "role": "user",
+      "content": "A garden would be perfect for the dogs, but I'd settle for a nice terrace."
+    },
+    {
+      "role": "assistant",
+      "content": "A garden or terrace sounds perfect for those lovely pups! Any other must-haves, like a lift or parking?"
+    },
+    {
+      "role": "user",
+      "content": "Parking would be great, and a lift is probably a necessity. Step-free access too, just thinking ahead."
+    },
+    {
+      "role": "assistant",
+      "content": "Absolutely, it's always good to think long-term. Do you prefer furnished or unfurnished places?"
+    },
+    {
+      "role": "user",
+      "content": "Unfurnished is better. I've got my own style and furniture that I'd like to bring."
+    },
+    {
+      "role": "assistant",
+      "content": "Personal style is important! How many people will be living with you? Just you and the dogs?"
+    },
+    {
+      "role": "user",
+      "content": "Yep, just me and the pups. Nice and simple."
+    },
+    {
+      "role": "assistant",
+      "content": "Simple is good! When are you hoping to make the move? Are you flexible with the date?"
+    },
+    {
+      "role": "user",
+      "content": "I'm looking to move within the next two months, but I can be flexible if needed."
+    },
+    {
+      "role": "assistant",
+      "content": "Great! Two months gives us a bit of time to find the perfect spot. Have you been looking around yet or seen any places?"
+    },
+    {
+      "role": "user",
+      "content": "Yes, started looking last month. Saw a couple of places, but they didn't feel right for some reason."
+    },
+    {
+      "role": "assistant",
+      "content": "It's all about the vibe, right? We'll find something that feels just right for you and your dogs. Ready to start digging into the details?"
+    },
+    {
+      "role": "user",
+      "content": "Absolutely! Let's find that perfect place for all of us."
+    },
+    {
+      "role": "assistant",
+      "content": "Awesome! I'll start sorting through some options and get back to you with the best matches. Excited to get you and your dogs settled in Shoreditch! 🏠"
+    }
+  ]
+}

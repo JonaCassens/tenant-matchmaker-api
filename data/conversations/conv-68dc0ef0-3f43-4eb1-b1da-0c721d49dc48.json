@@ -1,0 +1,88 @@
+{
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hey there! 🎉 Ready to dive into the hunt for a place in Shoreditch? What’s the vibe you’re going for?"
+    },
+    {
+      "role": "user",
+      "content": "Hey! Yeah, we’re three students looking for a chill place to share. Something fun and lively!"
+    },
+    {
+      "role": "assistant",
+      "content": "Nice! Shoreditch is definitely the place for good vibes. So, are we talking three bedrooms to keep everyone comfy?"
+    },
+    {
+      "role": "user",
+      "content": "Definitely three bedrooms. We need our own spaces, you know?"
+    },
+    {
+      "role": "assistant",
+      "content": "Absolutely, personal space is a must! How about budget-wise? Do you have a range you're trying to stick to?"
+    },
+    {
+      "role": "user",
+      "content": "We’re trying to keep it around £2,500 a month if possible. Hard to stretch more since we’re on a student budget."
+    },
+    {
+      "role": "assistant",
+      "content": "Totally get it, budget is key when you're in uni! 🙌 Are you guys hoping for any outdoor hangout spots like a terrace or balcony?"
+    },
+    {
+      "role": "user",
+      "content": "A balcony would be awesome if it’s in the budget. Great for parties and chill nights with friends."
+    },
+    {
+      "role": "assistant",
+      "content": "Balcony party vibes sound perfect! 🎶 Do you need the place to be furnished?"
+    },
+    {
+      "role": "user",
+      "content": "Oh, for sure. Furnished is a must. None of us have extra furniture, and it's easier that way."
+    },
+    {
+      "role": "assistant",
+      "content": "That makes total sense. Easier to just move in and start living! Any other must-haves? Like a lift or maybe a parking spot?"
+    },
+    {
+      "role": "user",
+      "content": "A lift would be nice, but not a dealbreaker. No cars here, so parking isn't needed."
+    },
+    {
+      "role": "assistant",
+      "content": "Got it, I’ll keep that in mind. 🚀 Do any of you have pets tagging along?"
+    },
+    {
+      "role": "user",
+      "content": "No pets with us, just three humans. Unless you count the occasional stuffed animal!"
+    },
+    {
+      "role": "assistant",
+      "content": "Haha, fair enough! And when are you looking to make the big move? Is your timing flexible?"
+    },
+    {
+      "role": "user",
+      "content": "We’d prefer to move in by the start of next month. We’re kind of on a tight timeline with the semester starting."
+    },
+    {
+      "role": "assistant",
+      "content": "Got it, the semester rush is real! 📚 Have you checked out any other spots yet, or are we just getting started?"
+    },
+    {
+      "role": "user",
+      "content": "We’ve seen a couple of places, but most were either too pricey or too far from campus."
+    },
+    {
+      "role": "assistant",
+      "content": "Yeah, finding the perfect mix can be tricky. Let’s find you something that checks all the boxes!"
+    },
+    {
+      "role": "user",
+      "content": "That would be amazing. Thanks for the help—it’s much appreciated!"
+    },
+    {
+      "role": "assistant",
+      "content": "Absolutely! Let’s get you guys into an awesome new pad. 🎉 I’ll keep you posted with some options soon!"
+    }
+  ]
+}

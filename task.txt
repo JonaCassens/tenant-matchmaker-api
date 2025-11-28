@@ -1,0 +1,212 @@
+Build a server/api endpoint that matchmakes a tenant to their perfect property.
+Scraped data from rightmove. JSON file which contains objects with properties
+Building an AI concierge that matches a tenant to their perfect property.
+One data file for rightmove property data
+Lots of files for conversations, also JSON.
+Build as an api endpoint with a python fastapi server that can be deployed into production.
+/matchmake - post endpoint - input is the conversation - output is 3 best matchmade properties.
+
+Plan:
+Step1:
+
+Clean rightmove JSON data (350 properties) to get new file with just:
+ID
+Out/In code (Postcode):
+Property Type
+Price
+Furnished?
+Space
+Let Type
+Amenities = [,] (List)
+
+Use gemini api key to extract these features from JSON file.
+Key: #############
+Gemini should also look at description and extract amenities into amenities list.
+
+Return new file with just these features.
+
+Example one property details (this is just one), everything after description should be scrapped:
+{
+  "id": "168257798",
+  "url": "https://www.rightmove.co.uk/properties/168257798#/?channel=RES_LET",
+  "title": "Studio apartment for rent in Studd Street, London, N1",
+  "channel": "RES_LET",
+  "displayAddress": "Studd Street, London, N1",
+  "countryCode": "GB",
+  "deliveryPointId": 64779919,
+  "ukCountry": "England",
+  "outcode": "N1",
+  "incode": "0QJ",
+  "bathrooms": 1,
+  "bedrooms": null,
+  "agent": "Frestons, Covering London and the Home Counties",
+  "agentPhone": "020 4538 6103",
+  "agentLogo": "https://media.rightmove.co.uk/260k/259079/branch_logo_259079_0000.png",
+  "agentDisplayAddress": "Covering London and the Home Counties",
+  "propertyType": "Apartment",
+  "price": "£1,850 pcm",
+  "secondaryPrice": "£427 pw",
+  "coordinates": {
+    "latitude": 51.538,
+    "longitude": -0.103674
+  },
+  "letAvailableDate": "20/10/2025",
+  "deposit": 2134,
+  "minimumTermInMonths": null,
+  "letType": "Long term",
+  "furnishType": "Furnished",
+  "type": "rent",
+  "councilTaxExempt": false,
+  "councilTaxIncluded": false,
+  "annualGroundRent": null,
+  "groundRentReviewPeriodInYears": null,
+  "groundRentPercentageIncrease": null,
+  "annualServiceCharge": null,
+  "councilTaxBand": null,
+  "domesticRates": null,
+  "description": "Presenting a lovely studio flat to rent in Islington. The property is on Studd Street and comprises a bedroom and 1 bathroom.Available from the 20th of October, covering 327 sq. ft. in living space and situated on the second floor, this modern property comes with high ceilings and ample storage. Further features and amenities include:- Private eat-in kitchen- Shared kitchen with dishwasher - Freezer  - Washer/Dryer- Shared patio with shed*Please note: - Bills are charged at £150 per month (excluding Council Tax)- Serviced accommodation, available until 1 May 2026, includes 1 linen change per monthThe flat is under the Council Tax band F. Situated on a quiet street, the property is located only moments away from Angel Tube Station.Please note, internal photos are available for qualifying applicants.Holding Deposit: £426.92",
+  "descriptionHtml": "Presenting a lovely studio flat to rent in Islington. The property is on Studd Street and comprises a bedroom and 1 bathroom.<br /><br />Available from the 20th of October, covering 327 sq. ft. in living space and situated on the second floor, this modern property comes with high ceilings and ample storage. <br /><br />Further features and amenities include:<br />- Private eat-in kitchen<br />- Shared kitchen with dishwasher<br /> - Freezer <br /> - Washer/Dryer<br />- Shared patio with shed<br /><br />*Please note: <br />- Bills are charged at £150 per month (excluding Council Tax)<br />- Serviced accommodation, available until 1 May 2026, includes 1 linen change per month<br /><br />The flat is under the Council Tax band F. Situated on a quiet street, the property is located only moments away from Angel Tube Station.<br /><br />Please note, internal photos are available for qualifying applicants.<br /><br />Holding Deposit: £426.92",
+  "features": [],
+  "tenure": null,
+  "yearsRemainingOnLease": null,
+  "images": [
+    "https://media.rightmove.co.uk/260k/259079/168257798/259079_RL6246_IMG_00_0000.jpeg",
+    "https://media.rightmove.co.uk/260k/259079/168257798/259079_RL6246_IMG_01_0000.jpeg"
+  ],
+  "brochures": [
+    {
+      "url": "https://frestons.10ninety.co.uk/PublicProperty/DisplayBrochure/6804",
+      "caption": "Brochure"
+    }
+  ],
+  "floorplans": [
+    {
+      "url": "https://media.rightmove.co.uk/260k/259079/168257798/259079_RL6246_FLP_00_0000.jpeg",
+      "caption": "Floorplan 1",
+      "type": "IMAGE",
+      "resizedFloorplanUrls": {
+        "size296x197": "https://media.rightmove.co.uk/dir/260k/259079/168257798/259079_RL6246_FLP_00_0000_max_296x197.jpeg"
+      }
+    }
+  ],
+  "nearestStations": [
+    {
+      "name": "Essex Road Station",
+      "types": [
+        "NATIONAL_TRAIN"
+      ],
+      "distance": 0.35801806258870117,
+      "unit": "miles"
+    },
+
+
+Step2:
+ Example conversation:
+
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hey there! 🌇 Excited to help you find the perfect top-floor haven in Shoreditch! What's on your wish list?"
+    },
+    {
+      "role": "user",
+      "content": "Hi! We're looking for a penthouse or a top-floor apartment, ideally with a great view. It's just the two of us."
+    },
+    {
+      "role": "assistant",
+      "content": "Sounds amazing! 🌟 How many bedrooms are you thinking you need for this dream apartment?"
+    },
+    {
+      "role": "user",
+      "content": "We're thinking at least two bedrooms. One for us and an extra for guests or maybe a home office."
+    },
+    {
+      "role": "assistant",
+      "content": "Nice choice, flexibility is always good! 💼 What about your budget range, any specific numbers in mind?"
+    },
+    {
+      "role": "user",
+      "content": "We're open to going up to £4,500 per month, but ideally would like to keep it closer to £4,000."
+    },
+    {
+      "role": "assistant",
+      "content": "That gives us plenty to work with! Do you have any preference for outdoor space, like a balcony or terrace?"
+    },
+    {
+      "role": "user",
+      "content": "A large terrace would be fantastic! We love entertaining, so some outdoor space would be a huge bonus."
+    },
+    {
+      "role": "assistant",
+      "content": "Perfect for hosting those rooftop parties! 🎉 Any other must-haves like parking or a lift?"
+    },
+    {
+      "role": "user",
+      "content": "Definitely a lift, and parking would be nice but not essential since we mostly use public transport."
+    },
+    {
+      "role": "assistant",
+      "content": "Got it, lift is a must, parking is a maybe. Do you prefer the place to be furnished or unfurnished?"
+    },
+    {
+      "role": "user",
+      "content": "Unfurnished would be best. We have some cool furniture pieces we're attached to."
+    },
+    {
+      "role": "assistant",
+      "content": "Sounds like you've got style! 😎 And just to confirm, no pets, right?"
+    },
+    {
+      "role": "user",
+      "content": "That's right, no pets. We're both pretty busy with work."
+    },
+    {
+      "role": "assistant",
+      "content": "Totally understandable! When are you hoping to move in? Any flexibility on dates?"
+    },
+    {
+      "role": "user",
+      "content": "We're aiming for mid-next month, but we could be a bit flexible if the place is perfect."
+    },
+    {
+      "role": "assistant",
+      "content": "Awesome! 🗓️ Have you already started looking or seen any places that caught your eye?"
+    },
+    {
+      "role": "user",
+      "content": "We've just started browsing. Saw a couple online but nothing in person yet. We wanted to get an idea of what's out there first."
+    },
+    {
+      "role": "assistant",
+      "content": "No worries, it's good to explore what's available first. I'll dig into options that fit your wishlist and budget. You ready for some exciting viewings soon?"
+    },
+      "role": "user",
+    {
+      "content": "Absolutely, can't wait to see what's out there! Thanks so much for your help."
+    },
+    {
+      "role": "assistant",
+      "content": "Anytime! 😊 I'll start lining up some fantastic options for you. Talk soon and happy house hunting! 🍀"
+    }
+  ]
+}
+
+
+Goal is to infer same values:
+Out/In code (Postcode):
+Property Type
+Price
+Furnished?
+Space
+Let Type
+Amenities = [,] (List)
+
+
+Step3:
+Find some kind of weighting to prioritise certain features when comparing properties with inferred values.
+Compare inferred values against properties and score them.
+Top 3 scores are returned.
+
+Step4:
+Search for top 3 scores id in original rightmove data, then return to /matchmake post endpoint
+

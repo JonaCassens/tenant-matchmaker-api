@@ -1,0 +1,96 @@
+{
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hey there! 🎉 Moving to the awesome Shoreditch, are we? What's the dream setup for you and your mates?"
+    },
+    {
+      "role": "user",
+      "content": "Hi! Yeah, it's me and two friends from uni. All quite new at this, so we're a bit excited and nervous."
+    },
+    {
+      "role": "assistant",
+      "content": "That's so cool! A little uni reunion in London. How many bedrooms are you thinking you'll need for everyone to be comfy?"
+    },
+    {
+      "role": "user",
+      "content": "We're thinking three bedrooms. One each, you know?"
+    },
+    {
+      "role": "assistant",
+      "content": "Got it! Everyone having their own space is definitely a must. What's your budget look like for the perfect pad? 💸"
+    },
+    {
+      "role": "user",
+      "content": "We'd love to keep it under £3,000, but maybe a bit more if something's perfect."
+    },
+    {
+      "role": "assistant",
+      "content": "Alright, we'll aim to find something that fits! Do you guys want any outdoor space like a balcony or terrace?"
+    },
+    {
+      "role": "user",
+      "content": "A small balcony would be amazing. Somewhere to chill after work."
+    },
+    {
+      "role": "assistant",
+      "content": "A balcony, sounds perfect for those Shoreditch sunsets. 🌇 Anything else on your wishlist? Like a lift or parking?"
+    },
+    {
+      "role": "user",
+      "content": "A lift would be nice, considering all the tech gear we're lugging around. But not a deal-breaker."
+    },
+    {
+      "role": "assistant",
+      "content": "Haha, tech life, right? 😅 What about furnishings? Does it need to come furnished?"
+    },
+    {
+      "role": "user",
+      "content": "Definitely furnished! None of us have much furniture yet."
+    },
+    {
+      "role": "assistant",
+      "content": "Easy peasy! I'll look for furnished options. Just you three, no pets to consider?"
+    },
+    {
+      "role": "user",
+      "content": "No pets, just us three amigos. 👫"
+    },
+    {
+      "role": "assistant",
+      "content": "Awesome, that keeps things simple. Any idea when you're looking to move in?"
+    },
+    {
+      "role": "user",
+      "content": "Hoping to be settled by next month, but we're a bit flexible."
+    },
+    {
+      "role": "assistant",
+      "content": "Great, flexibility helps. Have you started checking out places yet or is this the beginning of your search?"
+    },
+    {
+      "role": "user",
+      "content": "Just starting really, but we did look at one place. It wasn't quite right; felt too cramped."
+    },
+    {
+      "role": "assistant",
+      "content": "Gotcha, space is key. I'll make sure to find something that feels just right for you all. 😊"
+    },
+    {
+      "role": "user",
+      "content": "Thanks! Shoreditch vibes are what we're after, so fingers crossed."
+    },
+    {
+      "role": "assistant",
+      "content": "Shoreditch vibes for sure! 🎶 I'll get searching and make this uni reunion a reality. Anything else pop to mind?"
+    },
+    {
+      "role": "user",
+      "content": "Nope, just excited to see what you find!"
+    },
+    {
+      "role": "assistant",
+      "content": "Excited too! I'll dive in and update you very soon. Cheers to new adventures in London! 🥂"
+    }
+  ]
+}

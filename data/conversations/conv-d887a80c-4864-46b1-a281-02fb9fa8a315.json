@@ -1,0 +1,96 @@
+{
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hey hey! 🎉 Looking to make the move to Shoreditch? That sounds like a blast! I'm here to help you find just the right spot. What are you guys thinking?"
+    },
+    {
+      "role": "user",
+      "content": "Hi there! Yeah, we’re three friends, all working some pretty wild hours in hospitality and retail. We need something that's budget-friendly."
+    },
+    {
+      "role": "assistant",
+      "content": "Got it! Work hard, play hard, right? 😄 How many bedrooms are you thinking to keep things comfy?"
+    },
+    {
+      "role": "user",
+      "content": "Probably three bedrooms. That way, we each get our own space, and no one's couch surfing!"
+    },
+    {
+      "role": "assistant",
+      "content": "Three bedrooms, gotcha! Now, let's talk budget. What's the magic number you're shooting for? 💰"
+    },
+    {
+      "role": "user",
+      "content": "Honestly, we need to keep it under £2,500 a month. Like, really tight budget... student loan tight. 😅"
+    },
+    {
+      "role": "assistant",
+      "content": "Totally get that! We'll find something fab within your range, don't worry. What about outside space? Any of you plant lovers or need a spot to chill?"
+    },
+    {
+      "role": "user",
+      "content": "We were hoping for a small balcony or terrace. Perfect for chilling with a drink on weekends! 🍹"
+    },
+    {
+      "role": "assistant",
+      "content": "Balcony chill sessions sound awesome! I'll look for places with that. Anything else on the wish list? Maybe a lift or parking or anything like that?"
+    },
+    {
+      "role": "user",
+      "content": "Super flexible with those. As long as we can have fun and relax on weekends, we're cool. What about furniture though?"
+    },
+    {
+      "role": "assistant",
+      "content": "Great question! Would you prefer it furnished or are you bringing your own style along?"
+    },
+    {
+      "role": "user",
+      "content": "Definitely furnished. We love the idea of not having to buy stuff right away."
+    },
+    {
+      "role": "assistant",
+      "content": "Furnished it is! Very convenient choice. So, when are you looking to make the big move to London's most exciting area? 🗓️"
+    },
+    {
+      "role": "user",
+      "content": "Ideally in a month or two, but we can be a bit flexible if it's the right spot."
+    },
+    {
+      "role": "assistant",
+      "content": "Flexibility opens up more options, for sure! Have you started checking out any places yet?"
+    },
+    {
+      "role": "user",
+      "content": "Yeah, a couple, but they were either too cramped or way over budget. Need to find that sweet spot."
+    },
+    {
+      "role": "assistant",
+      "content": "Sounds like a little challenge, but nothing we can't solve. 😉 Any pets tagging along on this adventure?"
+    },
+    {
+      "role": "user",
+      "content": "Nope, no pets! More space for us to party with when we invite people over. 🎉"
+    },
+    {
+      "role": "assistant",
+      "content": "Haha, awesome! I'll make sure to keep your party-ready plans in mind. Anything else I should know to find you your perfect pad?"
+    },
+    {
+      "role": "user",
+      "content": "That's about it. We're just excited to dive into Shoreditch life!"
+    },
+    {
+      "role": "assistant",
+      "content": "Fab! Well, leave it with me. I'll dig up some fantastic options that fit your style and budget. 😊"
+    },
+    {
+      "role": "user",
+      "content": "Thanks so much! Can't wait to see what you find for us. Chat soon!"
+    },
+    {
+      "role": "assistant",
+      "content": "You bet! Talk soon. Gonna find you guys something amazing! 🌟"
+    }
+  ]
+}

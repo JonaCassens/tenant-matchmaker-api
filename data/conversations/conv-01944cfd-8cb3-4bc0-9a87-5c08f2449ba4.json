@@ -1,0 +1,100 @@
+{
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Hey there! 👋 Looking to dive into the Shoreditch vibe? I'm here to help find your dream spot!"
+    },
+    {
+      "role": "user",
+      "content": "Hey! Yeah, we're really into the tech scene, so Shoreditch feels like the perfect match for us."
+    },
+    {
+      "role": "assistant",
+      "content": "Absolutely, Shoreditch is buzzing with tech energy! How many bedrooms are you guys looking for?"
+    },
+    {
+      "role": "user",
+      "content": "We’re thinking two bedrooms. Probably more practical for us."
+    },
+    {
+      "role": "assistant",
+      "content": "Two bedrooms sounds great! 🛌 What's the budget you're comfortable with?"
+    },
+    {
+      "role": "user",
+      "content": "We can stretch up to £4,000 for the right place, especially if it's got all the smart home goodies."
+    },
+    {
+      "role": "assistant",
+      "content": "Nice! Smart home features are definitely a win 🏆. So, any outdoor space preferences? Like a balcony or terrace?"
+    },
+    {
+      "role": "user",
+      "content": "A terrace would be awesome for some chill evenings. But a nice balcony would work too."
+    },
+    {
+      "role": "assistant",
+      "content": "Got it! 🌿 What about any other must-haves, like parking or a lift?"
+    },
+    {
+      "role": "user",
+      "content": "A lift is crucial. No one likes hauling groceries up stairs! And parking would be nice to have."
+    },
+    {
+      "role": "assistant",
+      "content": "Totally understand. Groceries aren't exactly featherweight, haha! Do you need the place furnished or are you bringing your own stuff?"
+    },
+    {
+      "role": "user",
+      "content": "Furnished would be ideal. Less hassle for us that way."
+    },
+    {
+      "role": "assistant",
+      "content": "Gotcha! How many people will be living there? Just the two of you or anyone else joining?"
+    },
+    {
+      "role": "user",
+      "content": "Just the two of us, no extras!"
+    },
+    {
+      "role": "assistant",
+      "content": "Cool! 🚶‍♂️ Just checking, do you have any pets coming along?"
+    },
+    {
+      "role": "user",
+      "content": "No pets. Easier with our kind of lifestyle."
+    },
+    {
+      "role": "assistant",
+      "content": "Makes sense. When are you hoping to move in? Any flexibility with the dates?"
+    },
+    {
+      "role": "user",
+      "content": "We're aiming for next month, but we can adjust a bit if needed."
+    },
+    {
+      "role": "assistant",
+      "content": "Next month sounds doable! ⏰ Have you been looking around much yet, any views or places you didn’t fancy?"
+    },
+    {
+      "role": "user",
+      "content": "We've seen a couple of places, but they just didn't match up to the tech and modern feel we want."
+    },
+    {
+      "role": "assistant",
+      "content": "Let's find you a place that ticks all those boxes! I'll start digging up some smart, stylish options for you."
+    },
+    {
+      "role": "user",
+      "content": "Thanks! Can't wait to see what you find."
+    },
+    {
+      "role": "assistant",
+      "content": "You bet! I'll get on it and be in touch soon. Cheers! 🏠"
+    },
+    {
+      "role": "user",
+      "content": "Awesome, speak soon! 🍻"
+    }
+  ]
+}
